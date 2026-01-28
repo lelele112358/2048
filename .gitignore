@@ -1,0 +1,67 @@
+#***************************************************************
+# File: .gitignore
+# Description:
+#   Git ignore rules for the 2048 C project.
+# Notes:
+#   - Covers build artifacts, editor files, and OS junk
+#***************************************************************
+
+############################
+# Build artifacts (C/GCC)
+############################
+2048
+test_2048
+*.o
+*.out
+*.exe
+*.a
+*.so
+*.dylib
+*.dSYM/
+*.gcda
+*.gcno
+*.gcov
+
+############################
+# Save / runtime files
+############################
+save.dat
+highscore.dat
+
+############################
+# VS Code
+############################
+.vscode/
+*.code-workspace
+
+############################
+# macOS
+############################
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.VolumeIcon.icns
+.fseventsd
+
+############################
+# Linux
+############################
+*~
+.nfs*
+
+############################
+# Logs
+############################
+*.log
+
+############################
+# CMake (if added later)
+############################
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.user
